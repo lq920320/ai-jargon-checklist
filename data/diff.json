@@ -1,8 +1,22 @@
 {
-  "generatedAt": "2026-11-16T01:32:53.714279+00:00",
+  "generatedAt": "2026-11-23T02:12:07.684225+00:00",
   "added": [],
-  "removed": [],
+  "removed": [
+    "haystackagent",
+    "swarms",
+    "atomicagents",
+    "llamaindex",
+    "mastra",
+    "metagpt",
+    "openaiagentssdk",
+    "agnophidata",
+    "langgraph",
+    "camelai",
+    "semantickernel",
+    "pydanticai",
+    "dspy"
+  ],
   "changed": [],
-  "candidateCount": 3,
-  "totalTerms": 39
+  "candidateCount": 0,
+  "totalTerms": 26
 }
